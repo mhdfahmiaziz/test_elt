@@ -1,0 +1,18 @@
+s3-conn:
+  conn_type: aws
+  description: Koneksi ke minio / s3 (data lake)
+  extra: '{"endpoint_url": "http://minio:9000"}'
+  host: ''
+  login: minio
+  password: minio123
+  port: null
+  schema: ''
+warehouse:
+  conn_type: postgres
+  description: Koneksi ke data warehouse
+  extra: '{}'
+  host: warehouse
+  login: postgres
+  password: postgres
+  port: 5432
+  schema: postgres

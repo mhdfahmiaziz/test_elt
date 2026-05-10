@@ -1,0 +1,7 @@
+pandas
+pendulum
+minio
+apache-airflow-providers-postgres
+apache-airflow-providers-amazon
+apache-airflow-providers-slack
+pangres

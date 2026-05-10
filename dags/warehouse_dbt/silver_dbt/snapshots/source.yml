@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: source_bronze_snapshot
+    database: warehouse
+    schema: brz
+    tables:
+      - name: products

@@ -1,0 +1,5 @@
+{
+  "list_table_to_extract" : "['product_category_name_translation','sellers','customers','geolocation','order_payments','order_items','order_reviews','orders','products']" ,
+  "list_PK_to_extract" : "{'product_category_name_translation' : 'product_category_name', 'sellers' : 'seller_id','customers' : 'customer_id','geolocation':'geolocation_zip_code_prefix','order_payments':'order_id','order_items':'order_item_id','order_reviews':'review_id','orders':'order_id','products':'product_id'}",
+  "etl_pipeline_incremental_mode" : "False"
+}

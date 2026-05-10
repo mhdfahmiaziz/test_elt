@@ -1,0 +1,12 @@
+models:
+  - name: ggld_monthly_revenues
+    description: Monthly revenue aggregation 
+    columns:
+      - name: order_count
+        description: order agregation
+        data_tests:
+          - not_null
+      - name: revenue_month
+        description: Month for revenue aggregation
+        data_tests:
+          - not_null
